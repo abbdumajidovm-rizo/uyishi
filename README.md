@@ -1,1 +1,1 @@
-# uyishi
+uy-vazifa-rizo
